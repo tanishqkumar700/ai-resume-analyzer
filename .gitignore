@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Database
+*.db
+resume_analyzer.db
+
+# Secrets & Environment Variables
+.env
